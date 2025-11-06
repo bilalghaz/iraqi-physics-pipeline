@@ -1,0 +1,49 @@
+# Iraqi Physics OCR Pipeline - Optional Advanced Requirements
+# Install these only if you need advanced features
+
+# ============================================
+# Advanced Layout Analysis (Optional)
+# ============================================
+# layoutparser>=0.3.4
+# detectron2 - See INSTALL.md for installation instructions
+# Installation: pip install 'git+https://github.com/facebookresearch/detectron2.git'
+
+# ============================================
+# Formula Extraction (Optional)
+# ============================================
+# pix2tex>=0.1.2
+# texify - Install from GitHub:
+# Installation: pip install git+https://github.com/VikParuchuri/texify.git
+
+# ============================================
+# Arabic NLP Tools (Optional)
+# ============================================
+# pyarabic>=0.6.15
+# camel-tools>=1.5.0
+
+# ============================================
+# Evaluation Frameworks (Optional)
+# ============================================
+# ragas>=0.2.0
+# deepeval>=1.2.0
+# nltk>=3.9.0
+# rouge-score>=0.1.2
+
+# ============================================
+# Monitoring (Optional)
+# ============================================
+# prometheus-client>=0.20.0
+# opentelemetry-api>=1.27.0
+# opentelemetry-sdk>=1.27.0
+
+# ============================================
+# Advanced Vector Stores (Optional)
+# ============================================
+# chromadb>=0.5.0
+
+# ============================================
+# Code Quality Tools (Optional)
+# ============================================
+# black>=24.8.0
+# ruff>=0.7.0
+# mypy>=1.11.0

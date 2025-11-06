@@ -1,0 +1,5 @@
+OCR Pipeline Summary
+==================================================
+Processed: data/raw/physics.pdf
+Timestamp: 2025-11-06T15:14:53.585741
+Stages completed: 9

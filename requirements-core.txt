@@ -1,0 +1,103 @@
+# Iraqi Physics OCR Pipeline - Core Requirements
+# Python 3.11+ required
+# These are the essential dependencies that install without issues
+
+# ============================================
+# PDF Processing (Essential)
+# ============================================
+PyMuPDF>=1.24.0
+pdfplumber>=0.11.0
+pdf2image>=1.17.0
+
+# ============================================
+# Image Processing (Essential)
+# ============================================
+opencv-python>=4.10.0
+Pillow>=10.4.0
+numpy>=1.24.0,<2.0.0
+scikit-image>=0.22.0
+
+# ============================================
+# OCR Engines (Essential)
+# ============================================
+paddlepaddle>=2.6.0
+paddleocr>=2.7.0
+easyocr>=1.7.0
+anthropic>=0.35.0
+
+# ============================================
+# NLP & Text Processing (Essential)
+# ============================================
+transformers>=4.45.0
+sentence-transformers>=3.3.0
+torch>=2.4.0
+torchvision>=0.19.0
+
+# ============================================
+# Database Clients (Essential)
+# ============================================
+psycopg[binary]>=3.2.0
+pgvector>=0.3.0
+qdrant-client>=1.11.0
+neo4j>=5.25.0
+redis>=5.0.0
+
+# ============================================
+# Data Processing (Essential)
+# ============================================
+pandas>=2.2.0
+scipy>=1.13.0
+scikit-learn>=1.5.0
+
+# ============================================
+# LangChain & LLM Tools (Essential)
+# ============================================
+langchain>=0.3.0
+langchain-anthropic>=0.3.0
+langchain-community>=0.3.0
+langgraph>=0.2.0
+openai>=1.50.0
+tiktoken>=0.8.0
+
+# ============================================
+# API & Web Framework (Essential)
+# ============================================
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.9.0
+pydantic-settings>=2.5.0
+
+# ============================================
+# Math & Formulas (Essential)
+# ============================================
+sympy>=1.13.0
+
+# ============================================
+# Arabic Text Processing (Essential)
+# ============================================
+python-Levenshtein>=0.25.0
+
+# ============================================
+# Utilities (Essential)
+# ============================================
+python-dotenv>=1.0.0
+rich>=13.8.0
+loguru>=0.7.0
+tqdm>=4.66.0
+click>=8.1.0
+httpx>=0.27.0
+aiofiles>=24.1.0
+
+# ============================================
+# Database ORM (Essential)
+# ============================================
+sqlalchemy>=2.0.0
+alembic>=1.13.0
+
+# ============================================
+# Development Tools (Essential)
+# ============================================
+pytest>=8.3.0
+pytest-asyncio>=0.24.0
+ipython>=8.26.0
+jupyter>=1.1.0

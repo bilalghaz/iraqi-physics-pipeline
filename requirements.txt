@@ -1,0 +1,17 @@
+# Iraqi Physics OCR Pipeline - Main Requirements
+#
+# ⚠️ IMPORTANT: Use requirements-core.txt for easier installation
+#
+# Quick Start:
+#   pip install -r requirements-core.txt
+#
+# For advanced features:
+#   pip install -r requirements-optional.txt
+#
+# See INSTALL.md for detailed installation instructions
+
+# Core dependencies (always required)
+-r requirements-core.txt
+
+# Optional: Uncomment below if you need advanced features
+# -r requirements-optional.txt
